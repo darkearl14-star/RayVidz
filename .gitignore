@@ -1,0 +1,52 @@
+# Machine-local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local credentials and MCP configuration
+.env
+.env.*
+!.env.example
+.mcp.json
+data/
+
+# Locally generated episode projects and rendered exports
+Episode Sources/
+Final Videos/
+samples/Paskong Okada/
+samples/level-1-noob/doctor-pixel-leonids/Reddit Artwork.jpeg
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.flv
+*.wmv
+*.m4v
+*.mpeg
+*.mpg
+*.3gp
+*.mxf
+*.vob
+*.ogv
+
+# Build outputs and frontend dependencies
+node_modules/
+dist/
+build/
+.next/
+.vite/
+coverage/
+
+# Generated logs, temporary files, and editor/backup artifacts
+*.log
+*.tmp
+*.bak
+*.blend1
+*.blend2
+.DS_Store
+Thumbs.db

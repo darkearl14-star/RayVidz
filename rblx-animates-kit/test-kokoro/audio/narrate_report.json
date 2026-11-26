@@ -1,0 +1,7 @@
+{
+  "engine": "kokoro-onnx",
+  "voice": "am_fenrir",
+  "speed": 1.09,
+  "duration_seconds": 2.668,
+  "alignment": "not generated"
+}

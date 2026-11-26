@@ -1,0 +1,25 @@
+{
+  "catalog_version": 1,
+  "source_project": "RAYVIDZ TEST 001 - MYSTERY DOORS",
+  "character": {
+    "id": "pixel_man",
+    "asset_type": "registered_blocky_humanoid",
+    "geometry_strategy": "One reusable mesh weighted to a reusable armature; the mesh is not regenerated per frame.",
+    "actions": ["walk", "run", "turn", "look_around", "surprised_reaction", "confused_reaction", "disappointed_reaction", "frightened_reaction"]
+  },
+  "environment": [
+    {"id": "mystery_hallway", "asset_type": "procedural_environment", "reusable_parts": ["floor", "back_wall", "left_wall", "right_wall", "emissive_trim"]},
+    {"id": "mystery_door", "asset_type": "procedural_prop", "reusable_parts": ["door_leaf", "hinge_pivot", "frame", "knob"], "instances": 3},
+    {"id": "treasure_chest", "asset_type": "procedural_prop", "reusable_parts": ["base", "animated_lid", "trim"]},
+    {"id": "potato", "asset_type": "procedural_prop", "reusable_parts": ["body", "small_spots"]},
+    {"id": "crowned_chicken", "asset_type": "procedural_prop", "reusable_parts": ["body", "head", "beak", "eyes", "three_peak_crown"]},
+    {"id": "giant_eye", "asset_type": "procedural_prop", "reusable_parts": ["eyeball", "emissive_iris", "pupil", "point_light"]}
+  ],
+  "rendered_files": {
+    "blend_scene": "data/production/projects/<project_id>/source/scene.blend",
+    "frames": "data/production/projects/<project_id>/renders/blender/<job_id>/frame_000001.png ... frame_000300.png",
+    "video": "Mystery-Doors-10s.mp4",
+    "source_copy": "Mystery-Doors-Source.blend"
+  },
+  "generated_file_state": "Generated with Blender 5.2.4 LTS and validated as a 10-second, 300-frame H.264 MP4."
+}

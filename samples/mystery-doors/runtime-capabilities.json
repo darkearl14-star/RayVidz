@@ -1,0 +1,24 @@
+{
+  "script_models": [
+    "qwen3:1.7b",
+    "qwen3:4b",
+    "qwen2.5-coder:7b"
+  ],
+  "tts": {
+    "available": false,
+    "preferred": null,
+    "kokoro": {
+      "installed": false,
+      "available": false,
+      "voice": "af_heart"
+    },
+    "piper": {
+      "installed": false,
+      "available": false,
+      "path": null,
+      "model_configured": false
+    },
+    "note": "Optional local TTS is not configured; sound effects still work without voice models."
+  },
+  "procedural_sound_effects": true
+}

@@ -1,0 +1,25 @@
+{
+  "status_code": 200,
+  "result": {
+    "workflow": {
+      "id": "BLOCKY_3D_COMEDY",
+      "name": "Blocky 3D Comedy",
+      "genres": [
+        "comedy",
+        "blocky_3d",
+        "meme"
+      ],
+      "description": "Reusable 3D characters, rigged actions, Blender rendering, and video composition.",
+      "required_capabilities": [
+        "blender",
+        "pyav"
+      ],
+      "renderer": "blender",
+      "compositor": "pyav",
+      "available": true,
+      "missing_capabilities": []
+    },
+    "selected": true,
+    "reason": "All required backends are available."
+  }
+}

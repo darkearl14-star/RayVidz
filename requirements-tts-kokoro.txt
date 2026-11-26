@@ -1,0 +1,3 @@
+# Optional local Kokoro ONNX narration runtime. Setup downloads matching model
+# assets from the upstream release and verifies their SHA-256 checksums.
+kokoro-onnx==0.6.1

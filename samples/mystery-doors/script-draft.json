@@ -1,0 +1,337 @@
+{
+  "id": "686747953c43454db4995a8d3fcdba77",
+  "project_id": "5e163a3e522b41d881c2aac72cdaa9a7",
+  "parent_script_id": null,
+  "version": 1,
+  "status": "draft",
+  "title": "A blocky 3D game character opens three mystery doors: the first reveals a potato, the second a crown",
+  "model": "template-fallback",
+  "created_at": "2026-11-17T05:58:46.785642",
+  "approved_at": null,
+  "brief": {
+    "idea": "A blocky 3D game character opens three mystery doors: the first reveals a potato, the second a crowned chicken, and the third a terrifying glowing eye. The character panics and runs away.",
+    "genre": "comedy",
+    "duration_seconds": 10.0,
+    "fps": 30,
+    "visual_style": "Colorful blocky 3D game animation",
+    "target_audience": "general audience",
+    "tone": "playful, suspenseful, and surprising",
+    "characters": [
+      "A curious blocky game character"
+    ],
+    "dialogue_preference": "optional",
+    "caption_style": "meme",
+    "include_sound_effects": true,
+    "include_music": false,
+    "narrator_voice": null,
+    "narrator_engine": "auto",
+    "model": null
+  },
+  "script": {
+    "schema_version": "2.1.0",
+    "title": "A blocky 3D game character opens three mystery doors: the first reveals a potato, the second a crown",
+    "opening_hook": "A blocky 3D game character opens three mystery doors",
+    "premise": "A blocky 3D game character opens three mystery doors: the first reveals a potato, the second a crowned chicken, and the third a terrifying glowing eye. The character panics and runs away.",
+    "conclusion": "The character panics and runs away.",
+    "genre": "comedy",
+    "visual_style": "Colorful blocky 3D game animation",
+    "environment": "hallway",
+    "characters": [
+      {
+        "id": "character_1",
+        "name": "A curious blocky game character",
+        "appearance": "A curious blocky game character"
+      }
+    ],
+    "props": [
+      {
+        "id": "potato",
+        "kind": "potato",
+        "label": "Potato",
+        "reveal_after_scene": null
+      },
+      {
+        "id": "chicken",
+        "kind": "chicken",
+        "label": "Crowned Chicken",
+        "reveal_after_scene": null
+      },
+      {
+        "id": "eye",
+        "kind": "eye",
+        "label": "Glowing Eye",
+        "reveal_after_scene": null
+      },
+      {
+        "id": "door_1",
+        "kind": "door",
+        "label": "Mystery Door 1",
+        "reveal_after_scene": null
+      },
+      {
+        "id": "door_2",
+        "kind": "door",
+        "label": "Mystery Door 2",
+        "reveal_after_scene": null
+      },
+      {
+        "id": "door_3",
+        "kind": "door",
+        "label": "Mystery Door 3",
+        "reveal_after_scene": null
+      }
+    ],
+    "duration_frames": 300,
+    "fps": 30,
+    "scenes": [
+      {
+        "id": "scene_01",
+        "title": "Opening 1",
+        "description": "A blocky 3D game character opens three mystery doors",
+        "duration_frames": 60,
+        "shots": [
+          {
+            "id": "shot_01",
+            "description": "A blocky 3D game character opens three mystery doors",
+            "duration_frames": 60,
+            "camera": "medium",
+            "focus_asset_id": "door_1",
+            "actions": [
+              {
+                "target_id": "door_1",
+                "action": "open_door",
+                "offset_frame": 0,
+                "duration_frames": 60,
+                "parameters": {}
+              }
+            ],
+            "dialogue": [],
+            "narration": "",
+            "captions": [
+              {
+                "text": "A BLOCKY 3D GAME CHARACTER",
+                "offset_frame": 0,
+                "duration_frames": 27,
+                "style": "meme",
+                "animation": "pop",
+                "position": "auto",
+                "color": "#FFFFFA",
+                "font_size": 84
+              }
+            ],
+            "audio_cues": [
+              {
+                "kind": "door_creak",
+                "cue": "door creak",
+                "offset_frame": 8,
+                "duration_frames": 24,
+                "gain_db": -9.0,
+                "pan": 0.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scene_02",
+        "title": "Story beat 2",
+        "description": "the first reveals a potato",
+        "duration_frames": 60,
+        "shots": [
+          {
+            "id": "shot_02",
+            "description": "the first reveals a potato",
+            "duration_frames": 60,
+            "camera": "close_up",
+            "focus_asset_id": "potato",
+            "actions": [
+              {
+                "target_id": "character_1",
+                "action": "surprised_reaction",
+                "offset_frame": 0,
+                "duration_frames": 60,
+                "parameters": {}
+              }
+            ],
+            "dialogue": [],
+            "narration": "",
+            "captions": [
+              {
+                "text": "THE FIRST REVEALS A POTATO",
+                "offset_frame": 0,
+                "duration_frames": 27,
+                "style": "meme",
+                "animation": "pop",
+                "position": "auto",
+                "color": "#FFFFFA",
+                "font_size": 84
+              }
+            ],
+            "audio_cues": [
+              {
+                "kind": "pop",
+                "cue": "pop",
+                "offset_frame": 14,
+                "duration_frames": 24,
+                "gain_db": -9.0,
+                "pan": 0.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scene_03",
+        "title": "Story beat 3",
+        "description": "the second a crowned chicken",
+        "duration_frames": 60,
+        "shots": [
+          {
+            "id": "shot_03",
+            "description": "the second a crowned chicken",
+            "duration_frames": 60,
+            "camera": "wide",
+            "focus_asset_id": "chicken",
+            "actions": [
+              {
+                "target_id": "character_1",
+                "action": "idle",
+                "offset_frame": 0,
+                "duration_frames": 60,
+                "parameters": {}
+              }
+            ],
+            "dialogue": [],
+            "narration": "",
+            "captions": [
+              {
+                "text": "THE SECOND A CROWNED CHICKEN",
+                "offset_frame": 0,
+                "duration_frames": 27,
+                "style": "meme",
+                "animation": "pop",
+                "position": "auto",
+                "color": "#FFFFFA",
+                "font_size": 84
+              }
+            ],
+            "audio_cues": [
+              {
+                "kind": "cluck",
+                "cue": "cluck",
+                "offset_frame": 18,
+                "duration_frames": 24,
+                "gain_db": -9.0,
+                "pan": 0.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scene_04",
+        "title": "Story beat 4",
+        "description": "and the third a terrifying glowing eye.",
+        "duration_frames": 60,
+        "shots": [
+          {
+            "id": "shot_04",
+            "description": "and the third a terrifying glowing eye.",
+            "duration_frames": 60,
+            "camera": "wide",
+            "focus_asset_id": "eye",
+            "actions": [
+              {
+                "target_id": "character_1",
+                "action": "idle",
+                "offset_frame": 0,
+                "duration_frames": 60,
+                "parameters": {}
+              }
+            ],
+            "dialogue": [],
+            "narration": "",
+            "captions": [
+              {
+                "text": "AND THE THIRD A TERRIFYING",
+                "offset_frame": 0,
+                "duration_frames": 27,
+                "style": "meme",
+                "animation": "pop",
+                "position": "auto",
+                "color": "#FFFFFA",
+                "font_size": 84
+              }
+            ],
+            "audio_cues": [
+              {
+                "kind": "stinger",
+                "cue": "stinger",
+                "offset_frame": 12,
+                "duration_frames": 24,
+                "gain_db": -7.0,
+                "pan": 0.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scene_05",
+        "title": "Final beat 5",
+        "description": "The character panics and runs away.",
+        "duration_frames": 60,
+        "shots": [
+          {
+            "id": "shot_05",
+            "description": "The character panics and runs away.",
+            "duration_frames": 60,
+            "camera": "follow",
+            "focus_asset_id": null,
+            "actions": [
+              {
+                "target_id": "character_1",
+                "action": "run",
+                "offset_frame": 0,
+                "duration_frames": 60,
+                "parameters": {}
+              }
+            ],
+            "dialogue": [],
+            "narration": "",
+            "captions": [
+              {
+                "text": "THE CHARACTER PANICS AND RUNS",
+                "offset_frame": 0,
+                "duration_frames": 27,
+                "style": "meme",
+                "animation": "pop",
+                "position": "auto",
+                "color": "#FFFFFA",
+                "font_size": 84
+              }
+            ],
+            "audio_cues": [
+              {
+                "kind": "stinger",
+                "cue": "stinger",
+                "offset_frame": 12,
+                "duration_frames": 24,
+                "gain_db": -7.0,
+                "pan": 0.0
+              },
+              {
+                "kind": "footstep",
+                "cue": "footstep",
+                "offset_frame": 24,
+                "duration_frames": 24,
+                "gain_db": -7.0,
+                "pan": 0.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

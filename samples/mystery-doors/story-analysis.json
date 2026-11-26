@@ -1,0 +1,36 @@
+{
+  "status_code": 200,
+  "result": {
+    "model": "qwen3:1.7b",
+    "genre": "blocky_3d",
+    "visual_style": "blocky_3d",
+    "logline": "Pixel Man faces three mysterious doors, each leading to a different outcome, as he navigates a vibrant and chaotic adventure.",
+    "requested_duration": 10.0,
+    "scenes": [
+      {
+        "id": "scene_01",
+        "title": "Scene 1",
+        "summary": "",
+        "start": 0.0,
+        "duration": 4.0,
+        "shots": []
+      },
+      {
+        "id": "scene_02",
+        "title": "Scene 2",
+        "summary": "",
+        "start": 4.0,
+        "duration": 4.0,
+        "shots": []
+      },
+      {
+        "id": "scene_03",
+        "title": "Scene 3",
+        "summary": "",
+        "start": 8.0,
+        "duration": 2.0,
+        "shots": []
+      }
+    ]
+  }
+}

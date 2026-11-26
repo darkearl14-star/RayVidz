@@ -1,0 +1,30 @@
+RayVidz Laptop Transfer
+
+Extract the whole ZIP on the new laptop. Open the RayVidz folder and run setup.cmd.
+Final Videos contains 11 separate MP4s ready to review or upload.
+Doctor Pixel Presets contains the voice preset, editable Blender character and pose files.
+Keep the extracted archive while you work, since the installer may put the studio elsewhere.
+Episode Sources contains the production credits.
+
+To install the RayVidz studio on Windows, extract this ZIP and run setup.cmd from the RayVidz
+folder. Keep the optional Kokoro narration option on to install local narration support.
+Python, Node.js, FFmpeg and Blender must be available or obtainable by setup.
+The setup may need internet access to download runtimes and dependencies. The archived package
+contains the studio source, Windows setup app, and Kokoro model and voice data.
+
+Doctor Pixel Presets contains the Blender character, four transparent poses, a sample narration
+mix, a character guide, and the voice preset. The voice is Kokoro v1.0, am_fenrir, US English,
+at 1.09x. The preset JSON is read by the included narration script.
+
+The working Leonids example is under samples/level-1-noob/doctor-pixel-leonids.
+To synthesize new audio, use a Python environment with requirements-tts-kokoro.txt installed.
+Keep this archive layout so audio.py can find data/models/kokoro, then run:
+  python samples/level-1-noob/doctor-pixel-leonids/audio.py path/to/episode
+The episode folder needs story.json. For the example render.py, also install Pillow and PyAV.
+
+Doctor Pixel pops into the picture unboxed at key beats. Use his pointing and counting poses,
+animate the two mouth poses while he speaks, and close with a friendly spoken and on-screen
+Like & Subscribe.
+
+This is a clean toolkit and media bundle. The current RayVidz database, private projects,
+development environments, caches and render intermediates are outside this package.

@@ -1,0 +1,11 @@
+{
+  "name": "Doctor Pixel",
+  "engine": "kokoro_onnx",
+  "model": "kokoro-v1.0",
+  "voice": "am_fenrir",
+  "language": "en-us",
+  "speed": 1.09,
+  "mix_sample_rate_hz": 48000,
+  "narration_peak": 0.74,
+  "final_mix_peak": 0.81
+}

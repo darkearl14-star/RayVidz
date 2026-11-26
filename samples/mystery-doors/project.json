@@ -1,0 +1,145 @@
+{
+  "id": "5e163a3e522b41d881c2aac72cdaa9a7",
+  "name": "RAYVIDZ TEST 001 - MYSTERY DOORS",
+  "topic": "A blocky 3D game character opens three mystery doors: the first reveals a potato, the second a crowned chicken, and the third a terrifying glowing eye. The character panics and runs away.",
+  "script": "A blocky 3D game character opens three mystery doors: the first reveals a potato, the second a crown\n\nA blocky 3D game character opens three mystery doors\nA blocky 3D game character opens three mystery doors: the first reveals a potato, the second a crowned chicken, and the third a terrifying glowing eye. The character panics and runs away.\n\nOpening 1 (2.00s)\nA blocky 3D game character opens three mystery doors\n  Shot: A blocky 3D game character opens three mystery doors\n  Caption: A BLOCKY 3D GAME CHARACTER\n\nStory beat 2 (2.00s)\nthe first reveals a potato\n  Shot: the first reveals a potato\n  Caption: THE FIRST REVEALS A POTATO\n\nStory beat 3 (2.00s)\nthe second a crowned chicken\n  Shot: the second a crowned chicken\n  Caption: THE SECOND A CROWNED CHICKEN\n\nStory beat 4 (2.00s)\nand the third a terrifying glowing eye.\n  Shot: and the third a terrifying glowing eye.\n  Caption: AND THE THIRD A TERRIFYING\n\nFinal beat 5 (2.00s)\nThe character panics and runs away.\n  Shot: The character panics and runs away.\n  Caption: THE CHARACTER PANICS AND RUNS\n\nThe character panics and runs away.",
+  "aspect_ratio": "16:9",
+  "transition": "fade",
+  "burn_subtitles": true,
+  "created_at": "2026-11-17T03:41:57.078011",
+  "updated_at": "2026-11-17T05:58:46.926403",
+  "assets": [],
+  "scenes": [
+    {
+      "id": "76c709decfd44045a0867fcc5afec55d",
+      "project_id": "5e163a3e522b41d881c2aac72cdaa9a7",
+      "asset_id": null,
+      "title": "Door 1 - Treasure Chest",
+      "narration": "Pixel Man enters a colorful hallway with three mysterious doors. He opens the first door and finds a treasure chest containing one ordinary potato.",
+      "duration": 2.0,
+      "sort_order": 0
+    },
+    {
+      "id": "200005538eb84aee90ee720c7d8f58b7",
+      "project_id": "5e163a3e522b41d881c2aac72cdaa9a7",
+      "asset_id": null,
+      "title": "Door 2 - Chicken with Crown",
+      "narration": "He opens the second door and meets a tiny chicken wearing a golden crown.",
+      "duration": 2.0,
+      "sort_order": 1
+    },
+    {
+      "id": "377e2b90c27849519a328ac7b69a6dc1",
+      "project_id": "5e163a3e522b41d881c2aac72cdaa9a7",
+      "asset_id": null,
+      "title": "Door 3 - Glowing Eye",
+      "narration": "Behind the third door is a gigantic glowing eye. It blinks, the screen shakes, and Pixel Man runs away.",
+      "duration": 2.0,
+      "sort_order": 2
+    },
+    {
+      "id": "ae9bd0a8ece74d589a1a4b14afb5ca69",
+      "project_id": "5e163a3e522b41d881c2aac72cdaa9a7",
+      "asset_id": null,
+      "title": "Screen Captions",
+      "narration": "The screen captions: CHOOSE YOUR DESTINY, LEGENDARY LOOT, FINAL BOSS, WRONG SERVER!",
+      "duration": 2.0,
+      "sort_order": 3
+    },
+    {
+      "id": "5d7f5ccb705949c0802c5b2bf1f08777",
+      "project_id": "5e163a3e522b41d881c2aac72cdaa9a7",
+      "asset_id": null,
+      "title": "Pixel Man Runs Away",
+      "narration": "Pixel Man runs away, leaving the hallway behind. The screen fades to black.",
+      "duration": 2.0,
+      "sort_order": 4
+    }
+  ],
+  "jobs": [
+    {
+      "id": "c8f11d62775045edadcc5da87b6deeb3",
+      "project_id": "5e163a3e522b41d881c2aac72cdaa9a7",
+      "kind": "production_render",
+      "status": "completed",
+      "progress": 100,
+      "message": "Export ready",
+      "output_name": "A-blocky-3D-game-character-opens-three-mystery-doors-the-first-reveals-c8f11d62.mp4",
+      "download_url": "/api/jobs/c8f11d62775045edadcc5da87b6deeb3/download",
+      "captions_url": null,
+      "error": null,
+      "created_at": "2026-11-17T05:58:49.850513",
+      "updated_at": "2026-11-17T06:05:15.187311"
+    },
+    {
+      "id": "abeb05e459bd49ea859a9cd3dc312e49",
+      "project_id": "5e163a3e522b41d881c2aac72cdaa9a7",
+      "kind": "production_render",
+      "status": "completed",
+      "progress": 100,
+      "message": "Export ready",
+      "output_name": "RAYVIDZ-TEST-001---MYSTERY-DOORS-abeb05e4.mp4",
+      "download_url": "/api/jobs/abeb05e459bd49ea859a9cd3dc312e49/download",
+      "captions_url": null,
+      "error": null,
+      "created_at": "2026-11-17T04:53:18.180590",
+      "updated_at": "2026-11-17T04:58:31.513564"
+    },
+    {
+      "id": "f314dfcc055d4a19ac3f8714d5d04f04",
+      "project_id": "5e163a3e522b41d881c2aac72cdaa9a7",
+      "kind": "production_render",
+      "status": "cancelled",
+      "progress": 25,
+      "message": "Export cancelled",
+      "output_name": null,
+      "download_url": null,
+      "captions_url": null,
+      "error": null,
+      "created_at": "2026-11-17T04:50:53.754595",
+      "updated_at": "2026-11-17T04:52:43.151898"
+    },
+    {
+      "id": "e2214e57b25f4ae3ba3377c28cdeebb9",
+      "project_id": "5e163a3e522b41d881c2aac72cdaa9a7",
+      "kind": "production_render",
+      "status": "cancelled",
+      "progress": 53,
+      "message": "Export cancelled",
+      "output_name": null,
+      "download_url": null,
+      "captions_url": null,
+      "error": null,
+      "created_at": "2026-11-17T04:46:33.884704",
+      "updated_at": "2026-11-17T04:49:50.384850"
+    },
+    {
+      "id": "5f7349b051924e7f822c6cbfbc4e0065",
+      "project_id": "5e163a3e522b41d881c2aac72cdaa9a7",
+      "kind": "production_render",
+      "status": "cancelled",
+      "progress": 39,
+      "message": "Export cancelled",
+      "output_name": null,
+      "download_url": null,
+      "captions_url": null,
+      "error": null,
+      "created_at": "2026-11-17T04:42:37.384468",
+      "updated_at": "2026-11-17T04:45:14.250095"
+    },
+    {
+      "id": "c086958870eb45478f3cccbbd4cbeb86",
+      "project_id": "5e163a3e522b41d881c2aac72cdaa9a7",
+      "kind": "production_render",
+      "status": "completed",
+      "progress": 100,
+      "message": "Export ready",
+      "output_name": "RAYVIDZ-TEST-001---MYSTERY-DOORS-c0869588.mp4",
+      "download_url": "/api/jobs/c086958870eb45478f3cccbbd4cbeb86/download",
+      "captions_url": null,
+      "error": null,
+      "created_at": "2026-11-17T04:22:31.819291",
+      "updated_at": "2026-11-17T04:27:30.143534"
+    }
+  ]
+}

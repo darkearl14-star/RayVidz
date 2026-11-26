@@ -1,0 +1,48 @@
+{
+  "script_id": "686747953c43454db4995a8d3fcdba77",
+  "version": 1,
+  "fps": 30,
+  "total_frames": 300,
+  "captions": [
+    {
+      "start_frame": 0,
+      "end_frame": 27,
+      "start": 0.0,
+      "end": 0.9,
+      "text": "A BLOCKY 3D GAME CHARACTER",
+      "style": "meme"
+    },
+    {
+      "start_frame": 60,
+      "end_frame": 87,
+      "start": 2.0,
+      "end": 2.9,
+      "text": "THE FIRST REVEALS A POTATO",
+      "style": "meme"
+    },
+    {
+      "start_frame": 120,
+      "end_frame": 147,
+      "start": 4.0,
+      "end": 4.9,
+      "text": "THE SECOND A CROWNED CHICKEN",
+      "style": "meme"
+    },
+    {
+      "start_frame": 180,
+      "end_frame": 207,
+      "start": 6.0,
+      "end": 6.9,
+      "text": "AND THE THIRD A TERRIFYING",
+      "style": "meme"
+    },
+    {
+      "start_frame": 240,
+      "end_frame": 267,
+      "start": 8.0,
+      "end": 8.9,
+      "text": "THE CHARACTER PANICS AND RUNS",
+      "style": "meme"
+    }
+  ]
+}

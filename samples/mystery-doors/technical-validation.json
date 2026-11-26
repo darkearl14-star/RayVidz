@@ -1,0 +1,109 @@
+{
+  "ok": true,
+  "path": "C:\\Users\\alpha\\OneDrive\\Desktop\\RayVidz-package\\RayVidz\\data\\exports\\A-blocky-3D-game-character-opens-three-mystery-doors-the-first-reveals-c8f11d62.mp4",
+  "size_bytes": 4872834,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "frame_count": 300,
+  "duration_seconds": 10.0,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "audio_duration_seconds": 10.0,
+  "sampled_frame_luma": {
+    "0": 89.8909871720679,
+    "75": 87.70444685570988,
+    "150": 93.91721691743827,
+    "225": 94.7021875,
+    "299": 77.06016059027777
+  },
+  "issues": [],
+  "project_id": "5e163a3e522b41d881c2aac72cdaa9a7",
+  "job_id": "c8f11d62775045edadcc5da87b6deeb3",
+  "audio_mix": {
+    "path": "C:\\Users\\alpha\\OneDrive\\Desktop\\RayVidz-package\\RayVidz\\data\\production\\projects\\5e163a3e522b41d881c2aac72cdaa9a7\\generated\\audio\\mixes\\c8f11d62775045edadcc5da87b6deeb3.wav",
+    "sample_rate": 48000,
+    "channels": 2,
+    "duration_seconds": 10.0,
+    "sample_count": 480000,
+    "peak": 0.39843,
+    "audio_cues": [
+      {
+        "kind": "sfx",
+        "cue": "door_creak",
+        "start_frame": 8,
+        "duration_frames": 24,
+        "status": "mixed"
+      },
+      {
+        "kind": "sfx",
+        "cue": "pop",
+        "start_frame": 74,
+        "duration_frames": 24,
+        "status": "mixed"
+      },
+      {
+        "kind": "sfx",
+        "cue": "cluck",
+        "start_frame": 138,
+        "duration_frames": 24,
+        "status": "mixed"
+      },
+      {
+        "kind": "sfx",
+        "cue": "stinger",
+        "start_frame": 192,
+        "duration_frames": 24,
+        "status": "mixed"
+      },
+      {
+        "kind": "sfx",
+        "cue": "stinger",
+        "start_frame": 252,
+        "duration_frames": 24,
+        "status": "mixed"
+      },
+      {
+        "kind": "sfx",
+        "cue": "footstep",
+        "start_frame": 264,
+        "duration_frames": 24,
+        "status": "mixed"
+      }
+    ]
+  },
+  "composition": {
+    "output": "C:\\Users\\alpha\\OneDrive\\Desktop\\RayVidz-package\\RayVidz\\data\\exports\\A-blocky-3D-game-character-opens-three-mystery-doors-the-first-reveals-c8f11d62.mp4",
+    "frame_count": 300,
+    "captions": 5,
+    "audio": true
+  },
+  "renderer": "Blender",
+  "quality_control": {
+    "ok": true,
+    "fps": 30,
+    "total_frames": 300,
+    "caption_count": 5,
+    "dialogue_cue_count": 0,
+    "audio_cue_count": 6,
+    "sound_effect_count": 6,
+    "issues": [],
+    "warnings": []
+  },
+  "source_blend": "C:\\Users\\alpha\\OneDrive\\Desktop\\RayVidz-package\\RayVidz\\data\\production\\projects\\5e163a3e522b41d881c2aac72cdaa9a7\\source\\scene.blend",
+  "status": "passed",
+  "expected": {
+    "duration_seconds": 10,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "frames": 300,
+    "codec": "h264",
+    "audio": true
+  },
+  "sound_effects_mixed": true,
+  "sfx_cue_count": 6,
+  "video_created": true,
+  "sample_video": "Mystery-Doors-10s.mp4",
+  "sample_video_bytes": 4872834
+}

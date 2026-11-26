@@ -1,0 +1,27 @@
+{
+  "status_code": 200,
+  "result": {
+    "valid": true,
+    "schema_version": "1.0.0",
+    "workflow_id": "BLOCKY_3D_COMEDY",
+    "duration_seconds": 10.0,
+    "characters": [
+      {
+        "id": "pixel_man",
+        "name": "Pixel Man",
+        "version": 3
+      }
+    ],
+    "scene_count": 1,
+    "shot_count": 5,
+    "asset_count": 0,
+    "output": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "format": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac"
+    }
+  }
+}

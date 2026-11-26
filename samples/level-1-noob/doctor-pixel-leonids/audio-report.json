@@ -1,0 +1,40 @@
+{
+  "voice": "am_fenrir",
+  "cues": [
+    {
+      "start": 0.15,
+      "end": 4.1,
+      "text": "Imagine stepping outside and seeing this. What happened in 1833?"
+    },
+    {
+      "start": 4.13,
+      "end": 7.655833333333333,
+      "text": "Let's grab one streak. It can start with a speck of comet dust."
+    },
+    {
+      "start": 9.36,
+      "end": 12.265041666666667,
+      "text": "That little grain? Watch what happens when it gets to Earth."
+    },
+    {
+      "start": 13.0,
+      "end": 17.004708333333333,
+      "text": "Every November, Earth crosses the dusty trail of comet Tempel-Tuttle."
+    },
+    {
+      "start": 17.46,
+      "end": 21.33891666666667,
+      "text": "A grain hits the atmosphere at high speed. That flash is a meteor."
+    },
+    {
+      "start": 23.08,
+      "end": 28.521208333333334,
+      "text": "In 1833, Earth crossed an unusually dense patch. The shower became a storm."
+    },
+    {
+      "start": 29.07,
+      "end": 32.440875,
+      "text": "One, two, three. Okay. I'm gonna need a bigger counter."
+    }
+  ]
+}
